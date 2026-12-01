@@ -4,7 +4,7 @@
 
 **Lightweight Multi-Chain Crypto Wallet & Seed Scanner for Android (EVM, Bitcoin, Solana, Sui, TRON)**
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.2_(16_MB)-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.2.apk)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.5_(16_MB)-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.5.apk)
 [![Latest Release](https://img.shields.io/github/v/release/0xrohitsen/seedhunter-android?style=for-the-badge&color=00B4D8)](https://github.com/0xrohitsen/seedhunter-android/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B_(API_26%2B)-1F2937?style=for-the-badge&logo=android)](https://github.com/0xrohitsen/seedhunter-android/releases/latest)
 
@@ -16,9 +16,9 @@
 
 ## Direct Download
 
-> **[Download SeedHunter-v1.2.apk (Signed Release)](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.2.apk)**
+> **[Download SeedHunter-v1.5.apk (Signed Release)](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.5.apk)**
 >
-> - **Version:** `1.2` (`versionCode 3`)
+> - **Version:** `1.5` (`versionCode 6`)
 > - **Package:** `com.example.seedhunter`
 > - **Compatibility:** Android 8.0 (API 26) through Android 16+
 > - **SHA-256 Signing Cert:** `c78c05e6525b9155bc6cc7698d836d9952490fa3f6c9036fcb3c0736635691c2`
@@ -78,7 +78,7 @@ Choose the background mode that fits your battery and notification preferences:
 
 ## How to Install on Android
 
-1. Tap **[Download SeedHunter-v1.2.apk](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.2.apk)** on your Android phone.
+1. Tap **[Download SeedHunter-v1.5.apk](https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.5.apk)** on your Android phone.
 2. Open the downloaded `.apk` file and allow **Install from Unknown Sources** if prompted.
 3. Open **SeedHunter**, choose **Silent Service** or **WorkManager**, optionally toggle **Wi-Fi Only**, and tap **Start**.
 4. *(Recommended for Xiaomi / Samsung / Oppo / Vivo)* Tap **Allow Unrestricted Battery (Background)** inside the app so your phone does not restrict background execution.
