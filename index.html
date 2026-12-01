@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeedHunter Android — Lightweight Multi-Chain Crypto Wallet Scanner (APK Download)</title>
+  <meta name="description" content="Download SeedHunter v1.5 APK for Android. Lightweight multi-chain BIP39/BIP32/SLIP-0010 scanner supporting EVM, Bitcoin, Solana, Sui, and TRON with internet-only background modes and Telegram alerts." />
+  <meta name="keywords" content="SeedHunter Android, SeedHunter APK, multi-chain crypto scanner, EVM BTC SOL SUI TRX wallet scanner, Android background WorkManager, Telegram crypto alert" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://0xrohitsen.github.io/seedhunter-android/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SeedHunter Android v1.5 — Multi-Chain Background Scanner" />
+  <meta property="og:description" content="Run effortlessly in the background only when your phone has internet. Supports EVM, BTC, SOL, SUI & TRX (~44 MB RAM)." />
+  <meta property="og:url" content="https://0xrohitsen.github.io/seedhunter-android/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SeedHunter Android",
+    "operatingSystem": "Android 8.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "1.5",
+    "downloadUrl": "https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.5.apk",
+    "description": "Lightweight multi-chain crypto wallet scanner for Android supporting EVM, Bitcoin, Solana, Sui, and TRON with internet-aware background modes and Telegram alerts."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #070d1f;
+      --card: #101b36;
+      --card-elev: #162447;
+      --border: #233763;
+      --emerald: #38e8a5;
+      --cyan: #00b4d8;
+      --amber: #fbbf24;
+      --purple: #a855f7;
+      --red: #ef4444;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #0f2942 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0; border-bottom: 1px solid rgba(35, 55, 99, 0.55);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.2rem; }
+    .logo {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, #13293d, #0b3b3c);
+      border: 1px solid rgba(56, 232, 165, 0.45);
+      display: grid; place-items: center; font-size: 1.2rem;
+    }
+    .nav-links { display: flex; gap: 20px; color: var(--muted); font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--emerald); }
+
+    .hero {
+      text-align: center; padding: 64px 0 48px;
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(56, 232, 165, 0.12);
+      border: 1px solid rgba(56, 232, 165, 0.4);
+      color: var(--emerald); font-size: 0.85rem; font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15; font-weight: 800; margin-bottom: 18px;
+      background: linear-gradient(90deg, #ffffff, #38e8a5, #00b4d8);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 680px; margin: 0 auto 30px; color: var(--muted); font-size: 1.08rem;
+    }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--emerald); color: #052e1e; font-weight: 800;
+      padding: 15px 28px; border-radius: 14px; font-size: 1.05rem;
+      box-shadow: 0 10px 30px rgba(56, 232, 165, 0.25);
+      transition: transform 0.15s ease;
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--card); color: var(--text); font-weight: 600;
+      padding: 15px 24px; border-radius: 14px; border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+    .meta-strip {
+      margin-top: 22px; color: var(--muted); font-size: 0.85rem;
+      display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;
+    }
+
+    section { padding: 36px 0; }
+    h2 { font-size: 1.6rem; margin-bottom: 18px; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+    .step-num {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: rgba(0, 180, 216, 0.16); color: var(--cyan);
+      display: grid; place-items: center; font-weight: 800; margin-bottom: 10px;
+    }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; color: var(--cyan); word-break: break-all; }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding: 28px 0;
+      text-align: center; color: var(--muted); font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">🔑</div>
+        <span>SeedHunter</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#chains">Chains</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/0xrohitsen/seedhunter-android/releases">Releases</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">● v1.5 Signed Release • Android 8.0+</div>
+        <h1>Lightweight Multi-Chain Scanner for Android</h1>
+        <p>
+          Generate BIP39 mnemonics, derive EVM, Bitcoin, Solana, Sui &amp; TRON addresses, and check balances in the background — only when your phone has internet. Zero lag, ~44 MB RAM, and instant Telegram alerts.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://github.com/0xrohitsen/seedhunter-android/releases/latest/download/SeedHunter-v1.5.apk">
+            ⬇ Download APK (v1.5 • 16 MB)
+          </a>
+          <a class="btn-secondary" href="https://github.com/0xrohitsen/seedhunter-android/releases/latest">
+            View Release Notes
+          </a>
+        </div>
+        <div class="meta-strip">
+          <span>Package: <code>com.example.seedhunter</code></span>
+          <span>•</span>
+          <span>Default: <code>WORKERS=1</code></span>
+          <span>•</span>
+          <span>System / Dark / Light Theme</span>
+        </div>
+      </section>
+
+      <section id="chains">
+        <h2>5 Supported Blockchain Ecosystems</h2>
+        <div class="grid">
+          <div class="card">
+            <h3><span class="dot" style="background:var(--emerald)"></span> EVM Chains</h3>
+            <p>ETH, BSC, Polygon, Arbitrum, Optimism, Base &amp; custom RPCs. BIP44 <span class="mono">m/44'/60'/0'/0/0</span> (secp256k1 + Keccak-256).</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:var(--amber)"></span> Bitcoin (BTC)</h3>
+            <p>Mainnet Legacy P2PKH (<span class="mono">1...</span>). BIP44 <span class="mono">m/44'/0'/0'/0/0</span> (SHA256 + RIPEMD160 + Base58Check).</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:var(--purple)"></span> Solana (SOL)</h3>
+            <p>Mainnet Ed25519 + Base58. SLIP-0010 <span class="mono">m/44'/501'/0'/0'</span> via Solana JSON-RPC.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:var(--cyan)"></span> Sui (SUI)</h3>
+            <p>Mainnet Ed25519 + BLAKE2b-256 (<span class="mono">0x...</span> 66 chars). SLIP-0010 <span class="mono">m/44'/784'/0'/0'/0'</span> via Sui GraphQL.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:var(--red)"></span> TRON (TRX)</h3>
+            <p>Mainnet (<span class="mono">T...</span> 34 chars). BIP44 <span class="mono">m/44'/195'/0'/0/0</span> (Keccak-256 + 0x41 Base58Check).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works">
+        <h2>How It Works</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Silent Service (Continuous)</h3>
+            <p>Uses Android <code>NetworkCallback</code> + a 3-second watchdog. Runs while internet is ON, cancels requests &amp; pauses immediately when offline, and auto-recovers after Recents swipe or reboot.</p>
+          </div>
+          <div class="card">
+            <h3>WorkManager (No Notification)</h3>
+            <p>Zero notifications. Runs in Android-scheduled windows only when <code>CONNECTED</code> (or <code>UNMETERED</code> Wi-Fi Only) and <code>BatteryNotLow</code> are satisfied.</p>
+          </div>
+          <div class="card">
+            <h3>Home Hits &amp; Telegram Alerts</h3>
+            <p>View live derived addresses and any discovered Hits (with one-tap Address &amp; Seed Copy buttons) right on Home, plus instant Telegram alerts with your device name.</p>
+          </div>
+          <div class="card">
+            <h3>Custom RPC Manager</h3>
+            <p>Filter by chain type, toggle chains on/off, edit RPC URLs, or add your own private endpoints anytime inside the Chains tab.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="install">
+        <h2>Quick Installation</h2>
+        <div class="steps">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Download APK</h3>
+            <p>Tap the green Download button above to get <code>SeedHunter-v1.5.apk</code>.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Install on Android</h3>
+            <p>Open the APK file and allow <em>Install from Unknown Sources</em> if prompted.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Start Scanning</h3>
+            <p>Choose your Background Mode in Settings, tap <strong>Start</strong> on Home, and optionally allow unrestricted battery.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px;">
+          <p><strong>Signing Certificate SHA-256:</strong> <span class="mono">c78c05e6525b9155bc6cc7698d836d9952490fa3f6c9036fcb3c0736635691c2</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      SeedHunter Android • Hosted on GitHub Pages • <a href="https://github.com/0xrohitsen/seedhunter-android" style="color:var(--cyan)">GitHub Repository</a>
+    </footer>
+  </div>
+</body>
+</html>
